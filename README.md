@@ -35,7 +35,7 @@ This project was developed as a **Freelance Commission**. It serves as a backend
 
 ## **How to Run**
 
-1. **Clone Repository**: `git clone https://github.com/desdjaja/low-sugar-recommender.git`
+1. **Clone Repository**: `git clone https://github.com/desdjaja/product-recommendation.git`
 2. **Setup Environment**: Install required libraries:
    `pip install tensorflow pandas scikit-learn matplotlib`
 3. **Execute Notebook**: Open the file in the `notebooks/` folder via Google Colab or Jupyter Notebook and run the cells.
